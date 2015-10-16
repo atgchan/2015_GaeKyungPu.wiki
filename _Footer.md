@@ -7,4 +7,4 @@
      + [컨셉 기획서](https://github.com/atgchan/2015_GaeKyungPu/wiki/%EC%BB%A8%EC%85%89-%EA%B8%B0%ED%9A%8D%EC%84%9C)
 
 * 스터디 모임
-     + [10월 16일: 게임의 구상](https://github.com/atgchan/2015_GaeKyungPu/wiki/%EB%AA%A8%EC%9E%84-%EB%A6%AC%EC%8A%A4%ED%8A%B8)
+     + [모임 리스트](https://github.com/atgchan/2015_GaeKyungPu/wiki/%EB%AA%A8%EC%9E%84-%EB%A6%AC%EC%8A%A4%ED%8A%B8)
