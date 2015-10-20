@@ -1,8 +1,3 @@
-**개인별 Page**
-* [송원석]()
-* [노석민]()
-* [황종성]()
-
 팀에 관하여
 * [출사표](https://github.com/atgchan/2015_GaeKyungPu/wiki/%EC%B6%9C%EC%82%AC%ED%91%9C)
 * [팀 룰](https://github.com/atgchan/2015_GaeKyungPu/wiki/%ED%8C%80-%EB%A3%B0)
