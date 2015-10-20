@@ -10,3 +10,5 @@
 
 * 스터디 모임
      + [모임 리스트](https://github.com/atgchan/2015_GaeKyungPu/wiki/%EB%AA%A8%EC%9E%84-%EB%A6%AC%EC%8A%A4%ED%8A%B8)
+* 프로토타이핑
+     + [프로토타이핑 현황](https://docs.google.com/document/d/1RjPVi5wMpHWAeJK5TAEkPdFUc1ETKR92tgT-gwBwQCU/edit?usp=sharing)
