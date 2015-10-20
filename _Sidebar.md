@@ -1,6 +1,8 @@
 팀에 관하여
 * [출사표](https://github.com/atgchan/2015_GaeKyungPu/wiki/%EC%B6%9C%EC%82%AC%ED%91%9C)
 * [팀 룰](https://github.com/atgchan/2015_GaeKyungPu/wiki/%ED%8C%80-%EB%A3%B0)
+
+게임에 관하여
 * [컨셉기획서](https://github.com/atgchan/2015_GaeKyungPu/wiki/%EC%BB%A8%EC%85%89-%EA%B8%B0%ED%9A%8D%EC%84%9C)
 * [게임 룰](https://github.com/atgchan/2015_GaeKyungPu/wiki/2015.10.21-2%EC%B0%A8-%EA%B0%9C%EC%A0%95-%EA%B3%B5%EC%8B%9D-%EA%B2%8C%EC%9E%84-%EB%A3%B0)
 
