@@ -15,5 +15,6 @@
 * [10/15](https://github.com/atgchan/2015_GaeKyungPu/wiki/10-15-%EA%B2%8C%EC%9E%84-%EA%B8%B0%ED%9A%8D-%EB%AA%A8%EC%9E%84)
 
 **스터디**
+* 스터디 계획
 * git
 * STL
