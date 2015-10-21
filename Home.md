@@ -15,6 +15,6 @@
      + [최신 버전 게임 룰](https://github.com/atgchan/2015_GaeKyungPu/wiki/2015.10.21-2%EC%B0%A8-%EA%B0%9C%EC%A0%95-%EA%B3%B5%EC%8B%9D-%EA%B2%8C%EC%9E%84-%EB%A3%B0)
 
 * 프로토타이핑
-     + [프로토타입 플레이 1차](https://github.com/atgchan/2015_GaeKyungPu/wiki/%ED%94%84%EB%A1%9C%ED%86%A0%ED%83%80%EC%9E%85_%ED%94%8C%EB%A0%88%EC%9D%B4_%EA%B2%B0%EA%B3%BC-_1%EC%B0%A8)
-     + [프로토타입 플레이 2차](https://github.com/atgchan/2015_GaeKyungPu/wiki/%ED%94%84%EB%A1%9C%ED%86%A0%ED%83%80%EC%9E%85_%ED%94%8C%EB%A0%88%EC%9D%B4_%EA%B2%B0%EA%B3%BC_2%EC%B0%A8)
+     + [프로토타입 플레이 결과 1차](https://github.com/atgchan/2015_GaeKyungPu/wiki/%ED%94%84%EB%A1%9C%ED%86%A0%ED%83%80%EC%9E%85_%ED%94%8C%EB%A0%88%EC%9D%B4_%EA%B2%B0%EA%B3%BC-_1%EC%B0%A8)
+     + [프로토타입 플레이 결과 2차](https://github.com/atgchan/2015_GaeKyungPu/wiki/%ED%94%84%EB%A1%9C%ED%86%A0%ED%83%80%EC%9E%85_%ED%94%8C%EB%A0%88%EC%9D%B4_%EA%B2%B0%EA%B3%BC_2%EC%B0%A8)
      + [프로토타이핑 현황](https://docs.google.com/document/d/1RjPVi5wMpHWAeJK5TAEkPdFUc1ETKR92tgT-gwBwQCU/edit?usp=sharing)
