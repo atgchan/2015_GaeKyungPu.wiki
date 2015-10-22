@@ -23,4 +23,4 @@
 * [스터디 계획](https://github.com/atgchan/2015_GaeKyungPu/wiki/%EC%8A%A4%ED%84%B0%EB%94%94-%EA%B3%84%ED%9A%8D-%EB%B0%8F-%EA%B2%B0%EA%B3%BC)
 * git
 * [STL](https://github.com/atgchan/2015_GaeKyungPu/wiki/%5Bstl%5D)
-* [cocos2d-x]()
+* [cocos2d-x](https://github.com/atgchan/2015_GaeKyungPu/wiki/cocos2d-x)
