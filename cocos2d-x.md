@@ -1,7 +1,6 @@
 *한국어 버전 visual studio 쓰면 어떻게 되나 해봤더니 자동완성이 안되더이다...
 
-auto : 자료형을 쓰기 복잡하고 귀찮아서(?) 쓴다. 런타임시에는 똑같다.
-
+* auto : 자료형을 쓰기 복잡하고 귀찮아서(?) 쓴다. 런타임시에는 똑같다.
 * 좌표계 : 웹 등에서 좌측 상단이 0,0 으로 기준이 되는 것과 달리 cocos2d-x는 좌측 하단이 기준이 된다.
 * 앵커포인트 : 이미지, 텍스트 등 개체 출력시 기준점(개체에서의)이다. 왼쪽아래부터 0~1까지의 값으로 결정된다.
 
@@ -13,8 +12,10 @@ Z-order는 같은 부모를 가진 객체에만 적용
 * Z-order 변경 이 필요할 때는 reorderChild()를 사용
 
 ##Scene Graph
-*http://cocos2d-x.org/wiki/Scene_Graph
-*Since the Scene Graph is a tree; you can "walk the tree". Cocos2d-x uses the in-order walk algorithm. An in-order walk is the left side of the tree being walked, then the root node, then the right side of the tree. Since the right side of the tree is rendered last, it is displayed first on the scene graph.
+* http://cocos2d-x.org/wiki/Scene_Graph
+* Scene Stack을 이용해서 Scene을 관리
+* Director라는 Singleton이 있어서, getInstance()하여 push, pop, replace등을 할 수 있음
+* Since the Scene Graph is a tree; you can "walk the tree". Cocos2d-x uses the in-order walk algorithm. An in-order walk is the left side of the tree being walked, then the root node, then the right side of the tree. Since the right side of the tree is rendered last, it is displayed first on the scene graph.
 
 ##스프라이트 사용
 *이미지로부터 스프라이트 생성
