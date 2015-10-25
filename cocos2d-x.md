@@ -1,6 +1,6 @@
-* auto : 자료형을 쓰기 복잡하고 귀찮아서(?) 쓴다. 런타임시에는 똑같다.
-* 좌표계 : 웹 등에서 좌측 상단이 0,0 으로 기준이 되는 것과 달리 cocos2d-x는 좌측 하단이 기준이 된다.
-* 앵커포인트 : 이미지, 텍스트 등 개체 출력시 기준점(개체에서의)이다. 왼쪽아래부터 0~1까지의 값으로 결정된다.
+## 좌표계
+* 웹 등에서 좌측 상단이 0,0 으로 기준이 되는 것과 달리 cocos2d-x는 좌측 하단이 기준이 된다.
+* **마우스 이벤트를 받은 경우, Y좌표는 상단을 0으로 잡고 하단 방향을 -값으로 잡는다** ~~왜 그런지는 모르겠다... 이유가 있나?~~
 
 ##Z-order
 * Z-order 값은 부모가 같은 Brother 간의 높이만 조절
@@ -49,20 +49,7 @@ tag까지 지정할 수 있는 방법
 객체를 구분하는 구분 값
 getChildByTag()를 사용하여 태그로 부모에서 해당되는 자식의 객체를 리턴받을 수 있다.
 
-Cocos2d-x의 기본 자료형
-Point
-x,y값을 가지며 위치의 값을 지정할 때 사용.
-위치를 설정할 때 Point()를 사용하여 넘겨준다.
-ex) spr->setPosition(Point(100, 100));
-point.x, point.y를 직접 참조할 수 있다.
-Size
-width, height를 가지며, 크기를 지정할 때 사용한다.
-.width, .height를 직접 참조할 수 있다.
-Rect
-x,y좌표의 값을 가지는 origin과 너비,높이를 가지는 size로 구성되며, 영역을 지정할 때 사용한다.
-(중요) rect로 이미지를 자를때는 좌상측부터 시작하는 좌표계를 따른다.
-ex) Rect rect = Rect(240, 160, 100, 100)
-.origin(Point Type)과 .size를 직접 참조할 수 있다.
+
 
 Cocos2d-x의 기본 메소드
 setScale()
@@ -226,12 +213,28 @@ EaseBack~
 EaseBounce~
 공 튀기는 효과
 
+## Cocos2d-x의 기본 자료형
+* Point
+   * x,y값을 가지며 위치의 값을 지정할 때 사용.
+   * 위치를 설정할 때 Point()를 사용하여 넘겨준다.
+   * ex) spr->setPosition(Point(100, 100));
+   * point.x, point.y를 직접 참조할 수 있다.
 
+* Size
+   * width, height를 가지며, 크기를 지정할 때 사용한다.
+   * .width, .height를 직접 참조할 수 있다.
 
-Vec2
-Defines a 2-element floating point vector.
+* Rect
+   * x,y좌표의 값을 가지는 origin과 너비,높이를 가지는 size로 구성되며, 영역을 지정할 때 사용한다.
+   * **rect로 이미지를 자를때는 좌상측부터 시작하는 좌표계를 따른다.**
+   * ex) Rect rect = Rect(240, 160, 100, 100)
+   * .origin(Point Type)과 .size를 직접 참조할 수 있다.
 
-USING_NS_CC
+## 자잘한 내용들
+* USING_NS_CC
+   * using namespace cocos2d; 와 같다.
 
-##Link
+#Link
+* [USING_NS_CC]()
+* [Cocos2d-x 입력받기](https://github.com/atgchan/2015_GaeKyungPu/wiki/Cocos2d-x-입력-받기)
 * [CC_CALLBACK_N](https://github.com/atgchan/2015_GaeKyungPu/wiki/CC_CALLBACK_N)
