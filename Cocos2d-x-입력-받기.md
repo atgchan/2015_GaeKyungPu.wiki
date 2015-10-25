@@ -21,11 +21,45 @@ javascript처럼 onKeyPressed는 키가 눌린 시점을 의미하고,
 onKeyReleased는 키가 눌렸다가 떨어진 시점을 의미한다.
 
 ```c++
+// 키보드 키가 눌린 시점
 void onKeyPressed(cocos2d::EventKeyboard::KeyCode keyCode, cocos2d::Event* event);
+// 키보드 키가 눌렸다 올라오는 시점
 void onKeyReleased(cocos2d::EventKeyboard::KeyCode keyCode, cocos2d::Event* event);
 ```
 
+사용할 때는 아래와 같이 사용한다
+```c++
+auto keyListener = EventListenerKeyboard::create();
+keyListener->onKeyPressed = CC_CALLBACK_2(SampleClass::onKeyPressed, this);
+keyListener->onKeyReleased = CC_CALLBACK_2(SampleClass::onKeyReleased, this);
+```
 ## Mouse 입력
+KeyBoard 입력과 마찬가지로, 함수 이름만으로 무엇을 하는 함수인지 바로 알 수 있다.
+
+```c++
+// 마우스 이동
+ void onMouseMove(Event *event);
+// 마우스 버튼이 눌린 시점
+ void onMouseDown(Event *event);
+// 마우스 버튼 클릭 후 올라올 때
+ void onMouseUp(Event *event);
+// 마우스 스크롤 시
+ void onMouseScroll(Event *event);
+```
+
+사용법도 KeyBoard 사용법과 다를 바 없다.
+```c++
+auto mouseListener = EventListenerMouse::create();
+mouseListener->onMouseMove = CC_CALLBACK_1(MouseTest::onMouseMove, this);
+mouseListener->onMouseDown = CC_CALLBACK_1(MouseTest::onMouseDown, this);
+_eventDispatcher->addEventListenerWithSceneGraphPriority(_mouseListener, this);
+```
+
+* **유의사항**
+   * **mouse의 경우 CC_CALLBACK_2가 아니라 CC_CALL_BACK_1을 이용한다.**
+   * ~~참고한 위키에도 나와있지만,~~ 유의해야할 점은 cocos2d-x의 좌표계가 아래->위로 가면 y좌표가 증가하는 반면 EventMouse에서 getCursorY()함수를 통해 얻은 y값은 위에서 아래로 가면 y좌표가 증가하는 반전된 좌표축을 이용한다는 사실이다.
+   * 처음에 이 사실을 몰랐을 때에는 적잖이 당황했다... 좌측 하단을 (0,0)으로 설정할거라면 이것도 그렇게 해야하지 않나?
+   * **위 사항을 해결하기 위해 Director의 VisibleSize의 height를 받아서 height - getCursorY()값을 실 좌표축의 y값으로 지정했다**
 
 #Event 입력받기
 ##_eventDispatcher의 등장
@@ -40,6 +74,8 @@ _eventDispatcher->addEventListenerWithFixedPriority(keyListener, this);
 * **addEventListenerWithFixedPriority**
    * FixedPriority같은 경우 2번째 인자로 넘긴 숫자에 따른 고정된 우선 순위에 따라 콜백 함수를 호출하게 된다.
 
-
-* [참고1](https://github.com/jwvg0425/ProjectArthas/wiki/cocos2d-x-%EC%9E%85%EB%A0%A5-%EC%B2%98%EB%A6%AC-%EB%B0%8F-%EB%A9%94%EB%AA%A8%EB%A6%AC-%EA%B4%80%EB%A6%AC)
-* [참고2](http://www.gamefromscratch.com/post/2014/10/07/Cocos2d-x-Tutorial-Series-Handling-the-Keyboard.aspx)
+##참고
+* 좋은 자료 감사합니다 [갓현욱님](https://github.com/jwvg0425)
+* [EventDispatcher Mechanism](http://www.cocos2d-x.org/wiki/EventDispatcher_Mechanism)
+* [cocos2d x 입력 처리 및 메모리 관리|by 남현욱](https://github.com/jwvg0425/ProjectArthas/wiki/cocos2d-x-%EC%9E%85%EB%A0%A5-%EC%B2%98%EB%A6%AC-%EB%B0%8F-%EB%A9%94%EB%AA%A8%EB%A6%AC-%EA%B4%80%EB%A6%AC)
+* [COCOS2D-X TUTORIAL SERIES: HANDLING THE KEYBOARD](http://www.gamefromscratch.com/post/2014/10/07/Cocos2d-x-Tutorial-Series-Handling-the-Keyboard.aspx)
