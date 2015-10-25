@@ -75,7 +75,6 @@ _eventDispatcher->addEventListenerWithFixedPriority(keyListener, this);
    * FixedPriority같은 경우 2번째 인자로 넘긴 숫자에 따른 고정된 우선 순위에 따라 콜백 함수를 호출하게 된다.
 
 ##참고
-* 좋은 자료 감사합니다 [갓현욱님](https://github.com/jwvg0425)
 * [EventDispatcher Mechanism](http://www.cocos2d-x.org/wiki/EventDispatcher_Mechanism)
-* [cocos2d x 입력 처리 및 메모리 관리|by 남현욱](https://github.com/jwvg0425/ProjectArthas/wiki/cocos2d-x-%EC%9E%85%EB%A0%A5-%EC%B2%98%EB%A6%AC-%EB%B0%8F-%EB%A9%94%EB%AA%A8%EB%A6%AC-%EA%B4%80%EB%A6%AC)
+* [cocos2d x 입력 처리 및 메모리 관리 | by 남현욱](https://github.com/jwvg0425/ProjectArthas/wiki/cocos2d-x-%EC%9E%85%EB%A0%A5-%EC%B2%98%EB%A6%AC-%EB%B0%8F-%EB%A9%94%EB%AA%A8%EB%A6%AC-%EA%B4%80%EB%A6%AC)
 * [COCOS2D-X TUTORIAL SERIES: HANDLING THE KEYBOARD](http://www.gamefromscratch.com/post/2014/10/07/Cocos2d-x-Tutorial-Series-Handling-the-Keyboard.aspx)
