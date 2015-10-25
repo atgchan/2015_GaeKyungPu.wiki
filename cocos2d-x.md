@@ -1,3 +1,6 @@
+##Link
+* [CC_CALLBACK_N](https://github.com/atgchan/2015_GaeKyungPu/wiki/CC_CALLBACK_N)
+
 * auto : 자료형을 쓰기 복잡하고 귀찮아서(?) 쓴다. 런타임시에는 똑같다.
 * 좌표계 : 웹 등에서 좌측 상단이 0,0 으로 기준이 되는 것과 달리 cocos2d-x는 좌측 하단이 기준이 된다.
 * 앵커포인트 : 이미지, 텍스트 등 개체 출력시 기준점(개체에서의)이다. 왼쪽아래부터 0~1까지의 값으로 결정된다.
