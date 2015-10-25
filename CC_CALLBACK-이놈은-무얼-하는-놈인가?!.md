@@ -24,17 +24,17 @@ bool HelloWorld::init(){
     
     return true;
 }
-```
 
 void HelloWorld::playSound(){
     CCLOG("play sound");
 }
-
+```
 
 ##CC_CALLBACK_01
 CallFuncN과 함께 사용된다.
 실행하는 주체를 전달한다.
 
+```c++
 bool HelloWorld::init(){
     if (!Layer::init()){
         return false;
@@ -54,12 +54,13 @@ bool HelloWorld::init(){
 void HelloWorld::playSound(Ref *sender){   
     CCLOG("play sound");
 }
-
+```
 
 ##CC_CALLBACK_02
 터치 이벤트를 구현할 때 사용한다.
 주체와 이벤트를 자동으로 전달한다.
 
+```c++
 bool HelloWorld::init(){
     if (!Layer::init()){
         return false;
@@ -76,6 +77,7 @@ bool HelloWorld::onTouchBegan(Touch *touch, Event *event){
     CCLOG("click");
     return true;
 }
+```
 
 ##참고
 * [[Cocos2d-x]CC_CALLBACK](http://gnosy1590.tistory.com/17)
