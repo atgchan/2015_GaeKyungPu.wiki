@@ -8,6 +8,7 @@ Z-order는 같은 부모를 가진 객체에만 적용
 * Z-order는 enum으로 관리
 코드가 길어지면 한 Layer에 추가되는 모든 Child 들의 Zorder 값을 조사하러 코드를 뒤져야 하는 문제가 발생한다. Z-Order값을 enum으로 관리해 주는 것이 편리
 * Z-order 변경 이 필요할 때는 reorderChild()를 사용
+* 같은 Layer 내의 sprite들을 앞뒤 구분해서 출력하려면 setZOrder(-1 * sprite->getPositionY()) 하면 된다!
 
 ##Scene Graph
 * http://cocos2d-x.org/wiki/Scene_Graph
