@@ -9,6 +9,7 @@
 **게임에 관하여**
 * [컨셉기획서](https://github.com/atgchan/2015_GaeKyungPu/wiki/%EC%BB%A8%EC%85%89-%EA%B8%B0%ED%9A%8D%EC%84%9C)
 * [게임 룰](https://github.com/atgchan/2015_GaeKyungPu/wiki/2015.10.21-2%EC%B0%A8-%EA%B0%9C%EC%A0%95-%EA%B3%B5%EC%8B%9D-%EA%B2%8C%EC%9E%84-%EB%A3%B0)
+* [업데이트 노트](https://github.com/atgchan/2015_GaeKyungPu/wiki/%EB%B0%B0%ED%8F%AC-%EC%97%85%EB%8D%B0%EC%9D%B4%ED%8A%B8-%EB%85%B8%ED%8A%B8)
 
 **프로토타입 후기**
 * [프로토타입 하기](http://poet-carmen-41831.bitballoon.com/)
