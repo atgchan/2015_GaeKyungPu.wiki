@@ -302,7 +302,8 @@ mySprite->setTexture(CCTextureCache::sharedTextureCache()->addImage("newImage.pn
 
 * 이미지의 크기가 변한다면
 ````c++
-mySprite->initWithFile("newImage.png");
+mySprite->initWithFile("Character/spear_red_04.png");
+sprite->setAnchorPoint(Point(0.5, 0));
 ````
 
 * 참조 url
