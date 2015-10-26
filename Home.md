@@ -10,7 +10,7 @@
 
 * 스터디 모임
      + [모임 리스트](https://github.com/atgchan/2015_GaeKyungPu/wiki/%EB%AA%A8%EC%9E%84-%EB%A6%AC%EC%8A%A4%ED%8A%B8)
-     + [USING_NS_CC]()
+     + [cocos2d-x](https://github.com/atgchan/2015_GaeKyungPu/wiki/cocos2d-x)
      + [Cocos2d-x 입력받기](https://github.com/atgchan/2015_GaeKyungPu/wiki/Cocos2d-x-입력-받기)
      + [CC_CALLBACK_N](https://github.com/atgchan/2015_GaeKyungPu/wiki/CC_CALLBACK_N)
 
