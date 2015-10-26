@@ -45,10 +45,10 @@ auto spp = Sprite::create(pinfo);
 
 ## 또또또
 ```c++
-addChild()
-addChild(Node *child)
-addChild(Node *child, int localZOrder)
-addChild(Node *child, int localZOrder, int tag)
+addChild();
+addChild(Node *child);
+addChild(Node *child, int localZOrder);
+addChild(Node *child, int localZOrder, int tag);
 ```
 * child : 자식이 되는 객체
 * localZOrder : z축의 값(높은 것이 화면 위에 보인다.)
@@ -73,16 +73,19 @@ addChild(Node *child, int localZOrder, int tag)
 * setFlipped()
    + 객체 반전 용도
 ```c++
-setFlipped()
-setFlippedX(true)  //객체를 좌우 반전
-setFlippedY(true)  //객체를 상하 반전
+setFlipped();
+setFlippedX(true);  //객체를 좌우 반전
+setFlippedY(true);  //객체를 상하 반전
 ```
-setOpacity()
-객체의 투명도를 설정한다.
-0~255의 값을 가지며, 0은 완전투명, 255는 불투명
-텍스트 출력
-텍스트는 label 객체를 이용해서 출력한다.
-한글 출력 예
+* setOpacity()
+   + 객체의 투명도를 설정한다.
+   + 0~255의 값을 가지며, **0은 완전투명, 255는 불투명**
+
+
+##텍스트 출력
+* 텍스트는 label 객체를 이용해서 출력한다.
+```c++
+//한글 출력 예
 char stringtest[20];
 WideCharToMultiByte(CP_UTF8, 0, L"안녕, 세상!", -1, stringtest, 20, 0, 0);
 auto label = Label::createWithTTF(stringtest, "fonts/NanumPen.ttf", 34);
@@ -90,9 +93,12 @@ label->setTextColor(Color4B(0, 0, 0, 255));
 label->setPosition(Point(0, 0));
 label->setAnchorPoint(Point(0, 0));
 this->addChild(label);
-\n을 지원한다.
-Menu
-메뉴아이템을 여러 개 만들어서 하나의 메뉴로 덮는다.
+//\n을 지원한다.
+```
+
+##Menu
+* 메뉴아이템을 여러 개 만들어서 하나의 메뉴로 덮는다.
+```c++
 메뉴 버튼 생성 예제
 auto item_1 = MenuItemImage::create(“btn-play-normal.png”, “btn-play_selected.png”, CC_CALLBACK_!(HelloWorld::menuCallback_1, this));
 auto item_1 = MenuItemImage::create(“btn-highscores-normal.png”, “btn-highscores_selected.png”, CC_CALLBACK_!(HelloWorld::menuCallback_2, this));
@@ -105,34 +111,41 @@ void HelloWorld::menuCallback(Ref* sender)
 {
 CCLOG(“menuCallback!”);
 }
+```
+
 위와 같이 콜백함수는 직접 선언, 정의해줘야 한다.
-MenuItemImage 외에도 MenuItemFont, MenuItemLabel, MenuItemSprite가 있다. 설명은 생략.
-MenuItemToggle
-토글 아이템이다.
-어디에 써야 하는지 잘 모르겠다. 필요해지면 공부해야지.
-Action
-Action 기능을 사용하지 않고 구현하려면 타이머를 생성하여 프레임마다 쪼개서 어쩌고 저쩌고 ~~~ (할 수는 있지만 귀찮고 불편하다!)
-액션 사용 예제
+MenuItemImage 외에도 MenuItemFont, MenuItemLabel, MenuItemSprite가 있다.
+
+##MenuItemToggle
+* 토글 아이템이다.
+* 아직 사용하지 않아 정확한 사용법은 아직...
+
+##Action
+* Action 기능을 사용하지 않고 구현하려면 타이머를 생성하여 프레임마다 쪼개서 어쩌고 저쩌고 ~~~ (할 수는 있지만 귀찮고 불편하다!)
+```c++
+//액션 사용 예제
 auto action_1 = [ActionClass]::create(factor);
 node->runAction(action);
-By와 To의 차이
-By : 현재 좌표를 기준으로 Action을 취한다.
-To : 절대 좌표를 기준으로 Action을 취한다.
-기본 액션
+```
+*By와 To의 차이
+   + By : 현재 좌표를 기준으로 Action을 취한다.
+   + To : 절대 좌표를 기준으로 Action을 취한다.
+
+##기본 액션
 코코쓰투디엑쓰에서 제공하는 기본 액션은 다음과 같이 6가지로 구분할 수 있다.
 
-위치
-MoveBy, MoveTo, JumpBy, JumpTo, BezierBy, BezierTo, Place
-크기
-ScaleBy, ScaleTo
-회전
-RotateBy, RotateTo
-화면 출력
-Show, Hide, Blink, ToggleVisibility
-투명도
-FadeIn, FadeOut, FadeTo
-색상
-TintBy, TintTo
+* 위치
+   + MoveBy, MoveTo, JumpBy, JumpTo, BezierBy, BezierTo, Place
+* 크기
+   + ScaleBy, ScaleTo
+* 회전
+   + RotateBy, RotateTo
+* 화면 출력
+   + Show, Hide, Blink, ToggleVisibility
+* 투명도
+   + FadeIn, FadeOut, FadeTo
+* 색상
+   + TintBy, TintTo
 
 위치 position //To와 By 둘 중 하나만 설명해 놓는다.
 MoveTo : 이미지 이동
