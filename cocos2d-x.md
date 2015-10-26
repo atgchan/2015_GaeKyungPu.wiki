@@ -18,12 +18,15 @@ Z-order는 같은 부모를 가진 객체에만 적용
 
 ##스프라이트 사용
 *이미지로부터 스프라이트 생성
-*auto spr = Sprite::create(“Image_name.png”);
-*잘라서 출력하고 싶으면 : Sprite::create(“Image_name.png”, Rect(0,0,30,30));
-*spr->setAnchorPoint(Point(0.5, 0.5));
-*spr->setPosition(Point(100,100));//출력하고자 하는 화면(부모개체)상의 좌표
-*this->addChild(spr);//부모 개체
-*부모의 변경사항(좌표 이동, 확대, 축소 등)은 자식도 동시에 적용된다.
+```c++
+auto spr = Sprite::create(“Image_name.png”);
+//잘라서 출력하고 싶으면
+Sprite::create(“Image_name.png”, Rect(0,0,30,30));
+spr->setAnchorPoint(Point(0.5, 0.5));
+spr->setPosition(Point(100,100));//출력하고자 하는 화면(부모개체)상의 좌표
+this->addChild(spr);//부모 개체
+//부모의 변경사항(좌표 이동, 확대, 축소 등)은 자식도 동시에 적용된다.
+```
 
 ##polygon sprite
 *performance가 향상된다.
