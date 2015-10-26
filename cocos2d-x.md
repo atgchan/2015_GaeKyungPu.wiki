@@ -147,60 +147,76 @@ node->runAction(action);
 * 색상
    + TintBy, TintTo
 
-위치 position //To와 By 둘 중 하나만 설명해 놓는다.
-MoveTo : 이미지 이동
-MoveTo::create( 3.0, Point(450,50) )
-Point(450,50)의 위치로 3초동안 이동하는 액션
-MoveBy::create( 3.0, Point(450,50) )
-현재의 anchor point로부터 450,50만큼 떨어져있는 지점으로 이동하는 액션
-JumpBy : 점프!
-JumpBy::create(3.0, point(300,0), 150, 3)
-3초동안 300,0의 위치(상대위치)로 3번 점프한다.
-점프 높이는 150이다.
-한 번의 점프당 걸리는 시간은 1초 
-BezierTo : 시작점, 도착점, 2개의 제어점을 가지고 그려지는 3차 베지어 곡선대로 지정된 시간동안 움직인다.
+* 위치 position
+```c++
+//To와 By 둘 중 하나만 설명해 놓는다.
+//MoveTo : 이미지 이동
+MoveTo::create( 3.0, Point(450,50) );
+//Point(450,50)의 위치로 3초동안 이동하는 액션
+MoveBy::create( 3.0, Point(450,50) );
+//현재의 anchor point로부터 450,50만큼 떨어져있는 지점으로 이동하는 액션
+
+//JumpBy : 점프!
+JumpBy::create(3.0, point(300,0), 150, 3);
+//3초동안 300,0의 위치(상대위치)로 3번 점프한다.
+//점프 높이는 150이다.
+//한 번의 점프당 걸리는 시간은 1초 
+
+//BezierTo : 시작점, 도착점, 2개의 제어점을 가지고 그려지는 3차 베지어 곡선대로 지정된 시간동안 움직인다.
 ccBezierConfig bezierConfig_1;
 bezierConfig.controlPoint_1 = Point(200,250);
 bezierConfig.controlPoint_2 = Point(400,150);
 bezierConfig.endPosition = Point(450,50);
 auto action = BezierTo::create(3.0, bezierConfig);
- 
-제어점을 찍고 이동하는 것이 아니다!
+```
+**제어점을 찍고 이동하는 것이 아니다!**
 
-이런 식이다.
 Place : 객체의 위치를 지정된 위치로 변경한다.
 setPosition() 메소드와 동일한 기능을 수행한다.
 액션을 섞어서 쓸 때 setPosition() 대신 사용하면 된다.
-크기 scale
-ScaleTo : 지정한 시간동안 지정한 크기로 객체의 크기를 변경한다.
-ScaleTo::create(2.0, 3.0)
-2초동안 크기를 3배 확대한다(서서히!) -> setScale()과 다른 점.
-회전  rotate
-RotateBy : 지정한 시간 동안 지정한 각도로 객체를 회전시킨다.
-RotateTo - 입력 각도가 +이면 시계, -이면 반시계로 회전한다.
-180도가 넘으면 최단회전으로 회전한다. ex) 270이면 반시계로 90도 회전한다.
-RotateBy - 입력된 값만큼 정확히 회전한다.
-화면 출력 visible
-Show
-setVisible(true)를 해준다.
-역시나 조합할때나 쓰지 단독으로는 안쓴다.
-Hide
-Show의 반대이다.
-Blink : 지정된 시간 동안 지정한 횟수만큼 객체를 깜빡이게 한다.
-Blink::create(3.0, 10) //3초동안 10번 깜빡깜빡
-ToggleVisibility : setVisible()의 값을 반대로 바꿔준다.
-투명도 opacity
-FadeIn : 지정된 시간 동안 객체의 투명도를 0에서 255로 변하게 한다.
-이미 255(보이는 상태)였다면 FadeIn 했을 때 0으로 한번에 변했다가 서서히 나타난다.
-FadeIn::create(3.0)
-FadeOut : FadeIn의 반대이다.
-FadeTo : 지정한 투명도로 바꿔준다.
-색상 color
-TintTo : 지정 시간동안 지정 RGB값으로 색상을 변경한다.
-모든 색상을 해당 RGB값으로 변경하는 것이 아니라, 지정한 색상의 셀로판지를 위에 올려놓고 본다고 생각하면 된다.
-TintTo::create(3.0, 255,0,255)
-3초동안 보라색 tint컬러로 변하게 한다.
-응용 액션 action
+
+* 크기 scale
+   + ScaleTo : 지정한 시간동안 지정한 크기로 객체의 크기를 변경한다.
+```c++
+ScaleTo::create(2.0, 3.0);
+//2초동안 크기를 3배 확대한다(서서히!) -> setScale()과 다른 점.
+```
+
+* 회전  rotate
+   + RotateBy : 지정한 시간 동안 지정한 각도로 객체를 회전시킨다.
+   + RotateTo - 입력 각도가 +이면 시계, -이면 반시계로 회전한다.
+   + 180도가 넘으면 최단회전으로 회전한다. ex) 270이면 반시계로 90도 회전한다.
+   + RotateBy - 입력된 값만큼 정확히 회전한다.
+
+
+* 화면 출력 visible
+   + Show : setVisible(true)를 해준다.
+      + 역시나 조합할때나 쓰지 단독으로는 안쓴다.
+   + Hide : Show의 반대이다.
+   + Blink : 지정된 시간 동안 지정한 횟수만큼 객체를 깜빡이게 한다.
+   + ToggleVisibility : setVisible()의 값을 반대로 바꿔준다.
+```c++
+Blink::create(3.0, 10); //3초동안 10번 깜빡깜빡
+```
+
+* 투명도 opacity
+   + FadeIn : 지정된 시간 동안 객체의 투명도를 0에서 255로 변하게 한다.
+   + 이미 255(보이는 상태)였다면 FadeIn 했을 때 0으로 한번에 변했다가 서서히 나타난다.
+```c++
+FadeIn::create(3.0);
+//FadeOut : FadeIn의 반대이다.
+//FadeTo : 지정한 투명도로 바꿔준다.
+```
+
+* 색상 color
+   + TintTo : 지정 시간동안 지정 RGB값으로 색상을 변경한다.
+   + 모든 색상을 해당 RGB값으로 변경하는 것이 아니라, 지정한 색상의 셀로판지를 위에 올려놓고 본다고 생각하면 된다.
+```c++
+TintTo::create(3.0, 255,0,255);
+//3초동안 보라색 tint컬러로 변하게 한다.
+```
+
+##응용 액션
 시퀀스 액션 sequence
 2개 이상의 액션을 순차적으로 실행한다. (액션 큐같은 느낌?)
 auto action_sequence = Sequence::create(action_0,action_1,…,NULL);
@@ -261,6 +277,5 @@ EaseBounce~
    * using namespace cocos2d; 와 같다.
 
 #Link
-* [USING_NS_CC]()
 * [Cocos2d-x 입력받기](https://github.com/atgchan/2015_GaeKyungPu/wiki/Cocos2d-x-입력-받기)
 * [CC_CALLBACK_N](https://github.com/atgchan/2015_GaeKyungPu/wiki/CC_CALLBACK_N)
