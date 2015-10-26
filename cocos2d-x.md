@@ -8,7 +8,11 @@ Z-order는 같은 부모를 가진 객체에만 적용
 * Z-order는 enum으로 관리
 코드가 길어지면 한 Layer에 추가되는 모든 Child 들의 Zorder 값을 조사하러 코드를 뒤져야 하는 문제가 발생한다. Z-Order값을 enum으로 관리해 주는 것이 편리
 * Z-order 변경 이 필요할 때는 reorderChild()를 사용
-* 같은 Layer 내의 sprite들을 앞뒤 구분해서 출력하려면 setZOrder(-1 * sprite->getPositionY()) 하면 된다!
+* 같은 Layer 내의 sprite들을 앞뒤 구분해서 출력하려면 
+```c++
+setZOrder(-1 * sprite->getPositionY());
+//위처럼 하면 된다!
+```
 
 ##Scene Graph
 * http://cocos2d-x.org/wiki/Scene_Graph
@@ -217,43 +221,56 @@ TintTo::create(3.0, 255,0,255);
 ```
 
 ##응용 액션
-시퀀스 액션 sequence
-2개 이상의 액션을 순차적으로 실행한다. (액션 큐같은 느낌?)
+* 시퀀스 액션 sequence
+   + 2개 이상의 액션을 순차적으로 실행한다. (액션 큐같은 느낌?)
+```c++
 auto action_sequence = Sequence::create(action_0,action_1,…,NULL);
 object->runAction(action_1);
-스폰 액션 spawn
-2개 이상의 액션을 동시에 실행한다.
-시퀀스 액션과 사용 방법이 같다.
-점프하면서 뒤집는 공중제비 같은 것을 만들 수 있다.
-리버스 액션 reverse
-->reverse 하면 된다.
-반대의 동작을 실행한다.
-딜레이타임 액션 delaytime
-DelayTime::create(3.0)
-반복repeat, 무한반복repeateforever 액션
-Repeat::create(action_1,5) //설명생략
-이즈 액션 ease
-액션을 실행할 때 가속도를 주는 액션이다.
-기존 액션을 wrapping하여 사용한다.
-EaseIn
-느렸다가 빠르게
-EaseOut
-빨랐다가 느리게
-EaseInOut
-느렷다가 빨랐다가 느리게
-======이하 In,Out,InOut 생략======
-EaseSine~
-느려지는 부분과 빨라지는 부분의 차이가 적다.
-Ease에서 가속비율이 1.5일때와 결과가 비슷
-EaseExponential~
-느려지는 부분과 빨라지는 부분의 차이가 크다.
-가속비율이 6.5일때와 비슷
-EaseElastict~
-고무줄 튕기는 효과
-EaseBack~
-뒤로 갔다가 목적지로 감 (로프반동같은느낌?)
-EaseBounce~
-공 튀기는 효과
+```
+
+* 스폰 액션 spawn
+   + 2개 이상의 액션을 동시에 실행한다.
+   + 시퀀스 액션과 사용 방법이 같다.
+   + (점프하면서 뒤집는 공중제비 같은 것을 만들 수 있다.)
+
+* 리버스 액션 reverse
+   + ->reverse 하면 된다.
+   + 반대의 동작을 실행한다.
+
+* 딜레이타임 액션 delaytime
+```c++
+DelayTime::create(3.0);
+```
+
+* 반복repeat, 무한반복repeateforever 액션
+```c++
+Repeat::create(action_1,5); //설명생략
+```
+
+* 이즈 액션 ease
+   + 액션을 실행할 때 가속도를 주는 액션이다.
+   + 기존 액션을 wrapping하여 사용한다.
+   + EaseIn : 느렸다가 빠르게
+   + EaseOut : 빨랐다가 느리게
+   + EaseInOut : 느렷다가 빨랐다가 느리게
+   + (======이하 In,Out,InOut 생략======)
+
+* EaseSine~
+   + 느려지는 부분과 빨라지는 부분의 차이가 적다.
+   + Ease에서 가속비율이 1.5일때와 결과가 비슷
+
+* EaseExponential~
+   + 느려지는 부분과 빨라지는 부분의 차이가 크다.
+   + 가속비율이 6.5일때와 비슷
+
+* EaseElastict~
+   + 고무줄 튕기는 효과
+
+* EaseBack~
+   + 뒤로 갔다가 목적지로 감 (로프반동같은느낌?)
+
+* EaseBounce~
+   + 공 튀기는 효과
 
 ## Cocos2d-x의 기본 자료형
 * Point
