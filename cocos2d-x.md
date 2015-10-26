@@ -293,6 +293,7 @@ Repeat::create(action_1,5); //설명생략
    * [sprite 상속 예제(header)](https://github.com/atgchan/2015_GaeKyungPu/blob/master/Cocos_practice/Classes/Self_Tile.h)
    * [sprite 상속 예제(cpp)]
 (https://github.com/atgchan/2015_GaeKyungPu/blob/master/Cocos_practice/Classes/Self_Tile.cpp)
+
 ## 자잘한 내용들
 * USING_NS_CC
    * using namespace cocos2d; 와 같다.
