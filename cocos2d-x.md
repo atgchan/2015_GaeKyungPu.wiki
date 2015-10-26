@@ -32,14 +32,18 @@ this->addChild(spr);//부모 개체
 *performance가 향상된다.
 *AutoPolygon이라는 helper class를 이용하여 간편하게 만들 수 있다.
 
-###기존 방식
-*auto mySprite = Sprite::create("filename.png");
-*Polygon Sprite 방식
-*// Generate polygon info automatically.
-*auto pinfo = AutoPolygon::generatePolygon("filename.png");
-*// Create a sprite with polygon info.
-*auto spp = Sprite::create(pinfo);
+```c++
+//기존 방식
+auto mySprite = Sprite::create("filename.png");
 
+//Polygon Sprite 방식
+// Generate polygon info automatically.
+auto pinfo = AutoPolygon::generatePolygon("filename.png");
+// Create a sprite with polygon info.
+auto spp = Sprite::create(pinfo);
+```
+
+## 또또또
 addChild()
 addChild(Node *child)
 child : 자식이 되는 객체
