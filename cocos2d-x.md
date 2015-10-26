@@ -294,6 +294,24 @@ Repeat::create(action_1,5); //설명생략
    * [sprite 상속 예제(cpp)]
 (https://github.com/atgchan/2015_GaeKyungPu/blob/master/Cocos_practice/Classes/Self_Tile.cpp)
 
+##Sprite의 현재 이미지를 다른 이미지로 바꿀 때
+* 이미지의 크기가 동일하다면
+````c++
+mySprite->setTexture(CCTextureCache::sharedTextureCache()->addImage("newImage.png"));
+````
+
+* 이미지의 크기가 변한다면
+````c++
+mySprite->initWithFile("newImage.png");
+````
+
+* 참조 url
+    ** [링크](http://stackoverflow.com/questions/10456040/how-to-swap-the-sprite-in-the-ccsprite-object-in-cocos2d-x)
+
+## sprite의 현재 사용중인 이미지를 구하는 방법
+* 기본 제공하는 방법은 없음..ㅜㅜ
+* setTag(int i)와 getTag()를 사용해서 임시로 변수를 들고있을 수 있게 할 수 있음
+
 ## 자잘한 내용들
 * USING_NS_CC
    * using namespace cocos2d; 와 같다.
