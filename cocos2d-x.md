@@ -306,7 +306,7 @@ mySprite->initWithFile("newImage.png");
 ````
 
 * 참조 url
-    ** [링크](http://stackoverflow.com/questions/10456040/how-to-swap-the-sprite-in-the-ccsprite-object-in-cocos2d-x)
+    * [링크](http://stackoverflow.com/questions/10456040/how-to-swap-the-sprite-in-the-ccsprite-object-in-cocos2d-x)
 
 ## sprite의 현재 사용중인 이미지를 구하는 방법
 * 기본 제공하는 방법은 없음..ㅜㅜ
