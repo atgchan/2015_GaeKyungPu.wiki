@@ -289,6 +289,9 @@ Repeat::create(action_1,5); //설명생략
    * ex) Rect rect = Rect(240, 160, 100, 100)
    * .origin(Point Type)과 .size를 직접 참조할 수 있다.
 
+*Sprite 상속 (스프라이트 상속)
+   * [sprite 상속 예제](https://github.com/atgchan/2015_GaeKyungPu/blob/master/Cocos_practice/Classes/Self_Tile.h)
+
 ## 자잘한 내용들
 * USING_NS_CC
    * using namespace cocos2d; 와 같다.
