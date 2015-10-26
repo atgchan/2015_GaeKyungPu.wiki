@@ -44,34 +44,39 @@ auto spp = Sprite::create(pinfo);
 ```
 
 ## 또또또
+```c++
 addChild()
 addChild(Node *child)
-child : 자식이 되는 객체
 addChild(Node *child, int localZOrder)
-localZOrder : z축의 값(높은 것이 화면 위에 보인다.)
-z축의 값만 따로 설정하고 싶으면 setZOrder()메소드를 사용
 addChild(Node *child, int localZOrder, int tag)
-tag까지 지정할 수 있는 방법
-태그는 부모에 붙어있는 자식에 특정 번호를 매기는 것
-태그의 용도
-객체를 구분하는 구분 값
-getChildByTag()를 사용하여 태그로 부모에서 해당되는 자식의 객체를 리턴받을 수 있다.
+```
+* child : 자식이 되는 객체
+* localZOrder : z축의 값(높은 것이 화면 위에 보인다.)
+* z축의 값만 따로 설정하고 싶으면 setZOrder()메소드를 사용
+* tag까지 동시에 지정 가능
+* 태그는 부모에 붙어있는 자식에 특정 번호를 매기는 것
+* getChildByTag()를 사용하여 태그로 부모에서 해당되는 자식의 객체를 리턴받을 수 있다.
 
 
+##Cocos2d-x의 기본 메소드
+* setScale()
+   + 객체를 확대, 축소
+   + 1보다 크면 확대, 작으면 축소
+* setScaleX(), setScaleY()
+   + 너비, 높이만 축소(또는확대)
+* setRotation()
+   + 객체를 회전(anchor point의 Z축을 중심으로)
+   + 360분법으로 회전
+   + +는 시계, -는 반시계
+* setRotationX(), setRotationY() : x,y축을 기준으로 회전
 
-Cocos2d-x의 기본 메소드
-setScale()
-객체를 확대, 축소
-1보다 크면 확대, 작으면 축소
-setScaleX(), setScaleY() : 너비, 높이만 축소(또는확대)
-setRotation()
-객체를 회전(anchor point의 Z축을 중심으로)
-360분법으로 회전
-+는 시계, -는 반시계
-setRotationX(), setRotationY() : x,y축을 기준으로 회전
+* setFlipped()
+   + 객체 반전 용도
+```c++
 setFlipped()
-setFlippedX(true) : 객체를 좌우 반전
-setFlippedY(true) : 객체를 상하 반전
+setFlippedX(true)  //객체를 좌우 반전
+setFlippedY(true)  //객체를 상하 반전
+```
 setOpacity()
 객체의 투명도를 설정한다.
 0~255의 값을 가지며, 0은 완전투명, 255는 불투명
