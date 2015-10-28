@@ -20,6 +20,7 @@
 **모임**
 * [10/15](https://github.com/atgchan/2015_GaeKyungPu/wiki/10-15-%EA%B2%8C%EC%9E%84-%EA%B8%B0%ED%9A%8D-%EB%AA%A8%EC%9E%84)
 * [10/25](https://github.com/atgchan/2015_GaeKyungPu/wiki/10-25-%EB%AA%A8%EC%9E%84)
+* [10/28](https://github.com/atgchan/2015_GaeKyungPu/wiki/10-28)
 
 **스터디**
 * [스터디 계획](https://github.com/atgchan/2015_GaeKyungPu/wiki/%EC%8A%A4%ED%84%B0%EB%94%94-%EA%B3%84%ED%9A%8D-%EB%B0%8F-%EA%B2%B0%EA%B3%BC)
