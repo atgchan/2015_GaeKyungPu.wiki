@@ -19,6 +19,50 @@
     * 참조로 전달되는 매개변수에 대해서도 동작한다.
     * 외부 보조 없이도 함수 포인터를 직접 다룰 수 있기에, ptr_fun/mem_fun/mem_fun_ref 등을 짬뽕시킬 필요가 없다.
 * std::bind(함수포인터, 인자1, ...);의 형태를 갖는다.
+* placeholder를 이용하여 bind 사용시 특정 매개변수의 위치를 지정할 수 있다.(?)
+
+``` c++
+#include <functional>
+#include <string>
+#include <iostream>
+ 
+using namespace std;
+using namespace std::placeholders;
+ 
+void show(const string& a, const string& b, const string& c)
+{
+    cout << a << "; " << b << "; " << c << endl;
+}
+ 
+int main()
+{
+    // x의 첫번째 인자는 show 함수의 첫번째 인자
+    // x의 두번째 인자는 show 함수의 두번째 인자
+    // x의 세번째 인자는 show 함수의 세번째 인자
+    auto x = bind(show, _1, _2, _3);
+ 
+    // y의 첫번째 인자는 show 함수의 세번째 인자
+    // y의 두번째 인자는 show 함수의 첫번째 인자
+    // y의 세번째 인자는 show 함수의 두번째 인자
+    auto y = bind(show, _3, _1, _2);
+ 
+    // function z의 경우 show 함수의 첫번째 인자는 "hello"로 고정된 상태
+    // z의 첫번째 인자는 show 함수의 세번째 인자
+    // z의 두번째 인자는 show 함수의 두번재 인자    
+    auto z = bind(show, "hello", _2, _1);
+     
+    x("one", "two", "three");
+    y("one", "two", "three");
+    z("one", "two");
+     
+    return 0;
+}
+ 
+// 결과는 다음과 같다.
+one; two; three
+three; one; two
+hello; two; one
+```
 
 
 ### reference
