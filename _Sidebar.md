@@ -3,6 +3,7 @@
 * [2주차](https://github.com/atgchan/2015_GaeKyungPu/wiki/2%EC%A3%BC%EC%B0%A8-%EB%B3%B4%EA%B3%A0%EC%84%9C)
 * [4주차](https://github.com/atgchan/2015_GaeKyungPu/wiki/4%EC%A3%BC%EC%B0%A8)
 * [5주차](https://github.com/atgchan/2015_GaeKyungPu/wiki/5%EC%A3%BC%EC%B0%A8)
+* [6주차](https://github.com/atgchan/2015_GaeKyungPu/wiki/6%EC%A3%BC%EC%B0%A8)
 
 **팀에 관하여**
 * [출사표](https://github.com/atgchan/2015_GaeKyungPu/wiki/%EC%B6%9C%EC%82%AC%ED%91%9C)
