@@ -31,3 +31,4 @@
 * [STL](https://github.com/atgchan/2015_GaeKyungPu/wiki/%5Bstl%5D)
 * [cocos2d-x](https://github.com/atgchan/2015_GaeKyungPu/wiki/cocos2d-x)
 * [CC_CALLBACK_N](https://github.com/atgchan/2015_GaeKyungPu/wiki/CC_CALLBACK_N)
+* [부동소수점 원리](https://github.com/atgchan/2015_GaeKyungPu/wiki/%EB%B6%80%EB%8F%99%EC%86%8C%EC%88%98%EC%A0%90%EC%9D%98-%EC%9B%90%EB%A6%AC-%EC%A0%95%EB%A6%AC)
